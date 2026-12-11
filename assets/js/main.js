@@ -37,3 +37,8 @@ document.querySelectorAll('[data-pillars]').forEach(r =>
   tabs(r, '.pillar-tab', '.pillar-panel', '.node, .tri-label'));
 document.querySelectorAll('[data-timeline]').forEach(r =>
   tabs(r, '.tl-stop', '.tl-panel', '.tl-bar'));
+
+// Troca de idioma mantém a seção atual (#âncora).
+document.querySelectorAll('[data-lang-switch]').forEach(a => {
+  a.addEventListener('click', () => { if (location.hash) a.href = a.href.split('#')[0] + location.hash; });
+});
