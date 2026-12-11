@@ -1,15 +1,15 @@
 :root {
-  --bg: #191919;
-  --surface: #232323;
-  --surface-2: #2c2c2c;
-  --line: #333;
-  --text: #e8e6e3;
-  --muted: #9b9a97;
+  --bg: #ffffff;
+  --surface: #f7f6f3;
+  --surface-2: #efede8;
+  --line: #e6e4df;
+  --text: #2b2b2b;
+  --muted: #787774;
   --yellow: #f2c94c;
   --yellow-ink: #b68d0a;
   --yellow-soft: #d9b53f;
-  --chip: #2e4a6b;
-  --chip-text: #cfe3ff;
+  --chip: #e1ecf4;
+  --chip-text: #1f4a6e;
   --radius: 12px;
   --max: 960px;
 }
@@ -22,13 +22,13 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 img { max-width: 100%; display: block; }
-a { color: var(--yellow); text-decoration-thickness: 1px; text-underline-offset: 3px; }
-a:hover { color: #ffe08a; }
-mark { background: rgba(242, 201, 76, .22); color: inherit; padding: 0 .15em; border-radius: 3px; }
+a { color: #8a6500; text-decoration-color: var(--yellow); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: #5c4300; }
+mark { background: rgba(242, 201, 76, .45); color: inherit; padding: 0 .15em; border-radius: 3px; }
 .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
 
 /* top bar */
-.topbar { position: sticky; top: 0; z-index: 10; background: rgba(25,25,25,.88); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.9); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
 .topbar-inner { display: flex; align-items: center; justify-content: space-between; height: 56px; gap: 16px; }
 .brand { white-space: nowrap; font: 600 16px "Poppins", sans-serif; color: var(--text); text-decoration: none; }
 .topbar nav { display: flex; gap: 20px; }
@@ -49,8 +49,8 @@ mark { background: rgba(242, 201, 76, .22); color: inherit; padding: 0 .15em; bo
 .intro { display: grid; grid-template-columns: 220px 1fr; gap: 40px; align-items: center; padding: 56px 0 8px; }
 .photo { width: 220px; height: 220px; object-fit: cover; border-radius: var(--radius); }
 .intro h1 { font: 700 40px/1.15 "Poppins", sans-serif; margin: 0; }
-.role { margin: 6px 0 20px; color: var(--yellow); font-weight: 700; font-size: 19px; }
-.intro blockquote { margin: 0; font-style: italic; font-size: 19px; color: #d6d4d0; border-left: 3px solid var(--yellow); padding-left: 18px; }
+.role { margin: 6px 0 20px; color: #9a7400; font-weight: 700; font-size: 19px; }
+.intro blockquote { margin: 0; font-style: italic; font-size: 19px; color: #4a4a4a; border-left: 3px solid var(--yellow); padding-left: 18px; }
 
 /* sections */
 .section { padding: 56px 0 8px; }
@@ -62,19 +62,19 @@ figure.wide img { border-radius: var(--radius); width: 100%; }
 
 /* cards */
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; }
-.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; color: var(--text); text-decoration: none; display: flex; flex-direction: column; transition: transform .15s ease, border-color .15s ease; }
-.card:hover { transform: translateY(-3px); border-color: #4a4a4a; color: var(--text); }
+.card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; color: var(--text); text-decoration: none; display: flex; flex-direction: column; transition: transform .15s ease, border-color .15s ease; }
+.card:hover { transform: translateY(-3px); border-color: #cfcac0; box-shadow: 0 8px 24px rgba(0,0,0,.06); color: var(--text); }
 .card-cover { aspect-ratio: 16 / 8; background: var(--surface-2); position: relative; overflow: hidden; }
 .card-cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .card-body { padding: 0 18px 18px; position: relative; }
-.card-icon { width: 44px; height: 44px; border-radius: 10px; object-fit: contain; margin-top: -22px; background: var(--surface); padding: 3px; font-size: 30px; line-height: 38px; text-align: center; }
+.card-icon { width: 44px; height: 44px; border-radius: 10px; object-fit: contain; margin-top: -22px; background: #fff; padding: 3px; font-size: 30px; line-height: 38px; text-align: center; }
 .card h3 { font-size: 17px; line-height: 1.35; margin: 10px 0 12px; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .chip { background: var(--chip); color: var(--chip-text); font-size: 12.5px; line-height: 1; padding: 6px 8px; border-radius: 5px; white-space: nowrap; }
 
 /* contact */
 .contact { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
-.contact-item { display: flex; gap: 12px; align-items: center; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; color: var(--text); text-decoration: none; }
+.contact-item { display: flex; gap: 12px; align-items: center; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; color: var(--text); text-decoration: none; }
 a.contact-item:hover { border-color: var(--yellow); color: var(--text); }
 
 /* article pages */
@@ -111,7 +111,7 @@ a.contact-item:hover { border-color: var(--yellow); color: var(--text); }
 .content th { background: var(--surface); }
 
 .pager { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 56px 0 0; }
-.pager a { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 18px; color: var(--text); text-decoration: none; font-weight: 700; line-height: 1.4; }
+.pager a { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 18px; color: var(--text); text-decoration: none; font-weight: 700; line-height: 1.4; }
 .pager a span { display: block; color: var(--muted); font-weight: 400; font-size: 13px; margin-bottom: 4px; }
 .pager a:hover { border-color: var(--yellow); color: var(--text); }
 .pager .next { text-align: right; }
